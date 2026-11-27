@@ -80,7 +80,6 @@
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://skillicons.dev/icons?i=opencv,pytorch&perline=8" alt="OpenCV and PyTorch" />
 </p>
 
 **Tools & DevOps**
