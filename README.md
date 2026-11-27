@@ -1,16 +1,17 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:173B4A,100:20A4A8&height=210&section=header&text=Nassyrkhan%20Kakhar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20QA&descAlignY=58&descSize=17" alt="Nassyrkhan Kakhar — Software Developer, Full-Stack & QA" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071629,50:102F52,100:174A78&height=210&section=header&text=Nassyrkhan%20Kakhar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20QA&descAlignY=58&descSize=17" alt="Nassyrkhan Kakhar — Software Developer, Full-Stack & QA" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+Web+Development;Backend+APIs+%26+Full-Stack+Projects;QA+%7C+Test+Cases+%7C+Automation;Computer+Vision+%7C+Pandas+%7C+NumPy" alt="Python, Java, web development, QA, automation and computer vision" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+Go+%7C+Web+Development;Backend+APIs+%26+Full-Stack+Projects;QA+%7C+Test+Cases+%7C+Automation;Computer+Vision+%7C+Pandas+%7C+NumPy" alt="Python, Java, web development, QA, automation and computer vision" />
   </a>
 </p>
 
 <p align="center">
-  <a href="mailto:techvoid@mail.ru"><img src="https://img.shields.io/badge/Email-techvoid%40mail.ru-36BCF7?style=flat-square&logo=mail.ru&logoColor=white" alt="Email Nassyrkhan" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kaharn&color=29b6f6&style=flat-square&label=Profile+views" alt="Profile views" />
+  <a href="mailto:techvoid@mail.ru"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=maildotru&logoColor=white" alt="Email Nassyrkhan" /></a>
   <a href="https://www.linkedin.com/in/kaharn/"><img src="https://img.shields.io/badge/LinkedIn-kaharn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 </p>
 
@@ -18,7 +19,7 @@
 
 ### 👋 About me
 
-- I build with **Python** and **Java**, and enjoy working across the full stack.
+- I build with **Python**, **Java**, and **Go**, and enjoy working across the full stack.
 - Interested in reliable web applications, clean APIs, and useful developer tools.
 - I care about software quality: from clear test cases to repeatable automated checks.
 - I also explore **computer vision** and data analysis with Python.
@@ -30,7 +31,7 @@
 **Languages & web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js&perline=8" alt="Python, Java, HTML, CSS and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=python,java,go,js,html,css&perline=8" alt="Python, Java, Go, JavaScript, HTML and CSS" />
 </p>
 
 **Python web development**
@@ -39,6 +40,14 @@
   <img src="https://skillicons.dev/icons?i=fastapi,django,flask&perline=8" alt="FastAPI, Django and Flask" />
   <img src="https://img.shields.io/badge/Litestar-2B6CB0?style=for-the-badge&logo=python&logoColor=white" alt="Litestar" />
   <img src="https://img.shields.io/badge/Django_Ninja-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django Ninja" />
+</p>
+
+**Go web frameworks**
+
+<p>
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" />
+  <img src="https://img.shields.io/badge/Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Fiber" />
+  <img src="https://img.shields.io/badge/Echo-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Echo" />
 </p>
 
 **Java & application development**
@@ -79,7 +88,7 @@
 **Tools & DevOps**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,idea,vscode&perline=10" alt="Git, GitHub, GitHub Actions, Docker, Linux, IntelliJ IDEA and VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,idea&perline=10" alt="Git, GitHub, GitHub Actions, Docker, Linux and IntelliJ IDEA" />
 </p>
 
 ---
@@ -90,6 +99,13 @@ I like building features with quality in mind from the start: define expected be
 
 ---
 
+### 📊 Kazakhstan GitHub rank
+
+<p align="center">
+  <a href="https://committers.top/kazakhstan.html"><img src="https://user-badge.committers.top/kazakhstan/kaharn.svg" alt="kaharn — Kazakhstan public commits rank" /></a>
+  <a href="https://committers.top/kazakhstan.html"><img src="https://user-badge.committers.top/kazakhstan/margulans.svg" alt="margulans — Kazakhstan public commits rank" /></a>
+</p>
+
 ### 📫 Contact
 
 - **Email:** [techvoid@mail.ru](mailto:techvoid@mail.ru)
@@ -97,5 +113,5 @@ I like building features with quality in mind from the start: define expected be
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20A4A8,50:173B4A,100:101820&height=100&section=footer" alt="Decorative footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=100&section=footer" alt="Decorative footer" />
 </p>
