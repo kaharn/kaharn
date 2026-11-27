@@ -1,11 +1,7 @@
 <!-- Header -->
 
-<!-- Footer -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=150&section=footer&text=Nassyrkhan%20Kakhar&fontSize=28&fontColor=ffffff&fontAlignY=70"
-    alt="Nassyrkhan Kakhar"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d0b59,50:5b2c83,100:9b5de5&height=200&section=header&text=Nassyrkhan%20Kakhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Back-end%20%7C%20Full-stack%20Developer&descAlignY=58&descSize=18" />
 </p>
 
 <p align="center">
