@@ -99,13 +99,9 @@ I like building features with quality in mind from the start: define expected be
 
 ---
 
-### 📊 Kazakhstan GitHub rank
 
-<p align="center">
-  [![Committers Top](https://user-badge.committers.top/kazakhstan/mathalama.svg)](https://committers.top/kazakhstan.html)
-  <a href="https://committers.top/kazakhstan.html"><img src="https://user-badge.committers.top/kazakhstan/margulans.svg" alt="margulans — Kazakhstan public commits rank" /></a>
-</p>
 
+[![Committers Top](https://user-badge.committers.top/kazakhstan/mathalama.svg)](https://committers.top/kazakhstan.html)
 ### 📫 Contact
 
 - **Email:** [techvoid@mail.ru](mailto:techvoid@mail.ru)
