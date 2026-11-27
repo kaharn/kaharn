@@ -41,15 +41,12 @@
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,django,flask&perline=8" alt="FastAPI, Django and Flask" />
   <img src="https://img.shields.io/badge/Litestar-2B6CB0?style=for-the-badge&logo=python&logoColor=white" alt="Litestar" />
-  <img src="https://img.shields.io/badge/Django_Ninja-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django Ninja" />
 </p>
 
 **Go web frameworks**
 
 <p>
   <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" />
-  <img src="https://img.shields.io/badge/Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Fiber" />
-  <img src="https://img.shields.io/badge/Echo-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Echo" />
 </p>
 
 **Java & application development**
@@ -75,7 +72,7 @@
 **Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,supabase&perline=8" alt="PostgreSQL, Redis, MySQL and Supabase" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,supabase&perline=8" alt="PostgreSQL, Redis, MySQL " />
 </p>
 
 **Data & computer vision**
@@ -84,7 +81,6 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://skillicons.dev/icons?i=opencv,pytorch&perline=8" alt="OpenCV and PyTorch" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
 </p>
 
 **Tools & DevOps**
