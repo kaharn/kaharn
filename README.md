@@ -104,7 +104,3 @@ I like building features with quality in mind from the start: define expected be
 - **Email:** [techvoid@mail.ru](mailto:techvoid@mail.ru)
 - **LinkedIn:** [linkedin.com/in/kaharn](https://www.linkedin.com/in/kaharn/)
 
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=100&section=footer" alt="Decorative footer" />
-</p>
