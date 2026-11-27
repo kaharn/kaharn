@@ -4,9 +4,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d0b59,50:5b2c83,100:9b5de5&height=200&section=header&text=Nassyrkhan%20Kakhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Back-end%20Developer%20%7C%20Full-Stack%20%7C%20QA&descAlignY=58&descSize=18" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071629,50:102F52,100:174A78&height=210&section=header&text=Nassyrkhan%20Kakhar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20QA&descAlignY=58&descSize=17" alt="Nassyrkhan Kakhar — Software Developer, Full-Stack & QA" />
-</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
