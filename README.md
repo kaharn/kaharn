@@ -1,6 +1,12 @@
 <!-- Header -->
+
+<!-- Footer -->
 <p align="center">
-  <img src="./profile-header.svg" alt="Nassyrkhan Kakhar — Software Developer, Full-Stack & QA" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=100&section=footer" alt="Decorative footer" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071629,50:102F52,100:174A78&height=210&section=header&text=Nassyrkhan%20Kakhar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20QA&descAlignY=58&descSize=17" alt="Nassyrkhan Kakhar — Software Developer, Full-Stack & QA" />
 </p>
 
 <p align="center">
@@ -99,13 +105,9 @@ I like building features with quality in mind from the start: define expected be
 
 ---
 
-### 📊 Kazakhstan GitHub rank
 
-<p align="center">
-  <a href="https://committers.top/kazakhstan.html"><img src="https://user-badge.committers.top/kazakhstan/kaharn.svg" alt="kaharn — Kazakhstan public commits rank" /></a>
-  <a href="https://committers.top/kazakhstan.html"><img src="https://user-badge.committers.top/kazakhstan/margulans.svg" alt="margulans — Kazakhstan public commits rank" /></a>
-</p>
 
+[![Committers Top](https://user-badge.committers.top/kazakhstan/mathalama.svg)](https://committers.top/kazakhstan.html)
 ### 📫 Contact
 
 - **Email:** [techvoid@mail.ru](mailto:techvoid@mail.ru)
