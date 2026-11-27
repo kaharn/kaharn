@@ -2,7 +2,10 @@
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=100&section=footer" alt="Decorative footer" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:174A78,50:102F52,100:071629&height=150&section=footer&text=Nassyrkhan%20Kakhar&fontSize=28&fontColor=ffffff&fontAlignY=70"
+    alt="Nassyrkhan Kakhar"
+  />
 </p>
 
 <p align="center">
